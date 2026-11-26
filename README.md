@@ -1,5 +1,14 @@
 # 🔁 Py2Lang: Python to Language Converter
 
+## Architecture
+
+```mermaid
+flowchart LR
+  I[Python source code] --> P[Parser and conversion logic]
+  P --> T[Target-language templates]
+  T --> O[Generated target-language code]
+```
+
 **Py2Lang** is a Jupyter Notebook-based tool that allows you to convert Python code snippets into equivalent code in other programming languages.
 
 ## 🚀 Features
