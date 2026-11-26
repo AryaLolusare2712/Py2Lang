@@ -1,5 +1,9 @@
 # 🔁 Py2Lang: Python to Language Converter
 
+## Project contribution
+
+Explores source-to-source translation by converting Python examples into alternative programming-language representations.
+
 ## Architecture
 
 ```mermaid
