@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # 🔁 Py2Lang: Python to Language Converter
 
 ## Project contribution
@@ -69,3 +65,7 @@ Install Jupyter if you don’t have it:
 ```bash
 pip install notebook
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
